@@ -1,5 +1,11 @@
 # Changelog
 
+## [4.1.12](https://github.com/melkortf/tf2-servers/compare/4.1.11...4.1.12) (2026-12-02)
+
+### Bug Fixes
+
+* **deps:** update TF2 Competitive Fixes to version 1.18.3 ([#332](https://github.com/melkortf/tf2-servers/issues/332)) ([ec09429](https://github.com/melkortf/tf2-servers/commit/ec0942916bf259ef5bd0c12cd771bb41e2a45529))
+
 ## [4.1.11](https://github.com/melkortf/tf2-servers/compare/4.1.10...4.1.11) (2026-11-28)
 
 ### Bug Fixes
