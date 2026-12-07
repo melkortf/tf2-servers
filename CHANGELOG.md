@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.1.13](https://github.com/melkortf/tf2-servers/compare/4.1.12...4.1.13) (2026-12-07)
+
+### Bug Fixes
+
+* **deps:** update F2's sourcemod plugins to version 20261204-1796383248795 ([#334](https://github.com/melkortf/tf2-servers/issues/334)) ([1944bda](https://github.com/melkortf/tf2-servers/commit/1944bda5d8eac000cd68b79e563fd9507f4f4d8f))
+* **deps:** update tf2rue to version v0.0.14 ([#333](https://github.com/melkortf/tf2-servers/issues/333)) ([2fe0f7a](https://github.com/melkortf/tf2-servers/commit/2fe0f7a666c1b4c4b633b338268fb993695608b6))
+
 ## [4.1.12](https://github.com/melkortf/tf2-servers/compare/4.1.11...4.1.12) (2026-12-02)
 
 ### Bug Fixes
