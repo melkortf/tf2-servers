@@ -1,5 +1,11 @@
 # Changelog
 
+## [4.1.16](https://github.com/melkortf/tf2-servers/compare/4.1.15...4.1.16) (2026-12-10)
+
+### Bug Fixes
+
+* **tf2-base:** use libtinfo6 and drop ncurses ([#335](https://github.com/melkortf/tf2-servers/issues/335)) ([e0605ff](https://github.com/melkortf/tf2-servers/commit/e0605ff0bce9279eee54b84597491c4ff6560f62))
+
 ## [4.1.15](https://github.com/melkortf/tf2-servers/compare/4.1.14...4.1.15) (2026-12-10)
 
 ### Bug Fixes
