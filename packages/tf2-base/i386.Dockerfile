@@ -33,12 +33,8 @@ RUN export DEBIAN_FRONTEND=noninteractive \
   unzip \
   gettext-base \
   libbsd0 \
-  && wget https://archive.ubuntu.com/ubuntu/pool/universe/n/ncurses/libncurses5_6.3-2ubuntu0.3_i386.deb \
-  && wget https://archive.ubuntu.com/ubuntu/pool/universe/n/ncurses/libtinfo5_6.3-2ubuntu0.3_i386.deb \
-  && dpkg -i libtinfo5_6.3-2ubuntu0.3_i386.deb \
-  && dpkg -i libncurses5_6.3-2ubuntu0.3_i386.deb \
-  && rm libncurses5_6.3-2ubuntu0.3_i386.deb \
-  && rm libtinfo5_6.3-2ubuntu0.3_i386.deb \
+  libtinfo6:i386 \
+  && ln -s libtinfo.so.6 /usr/lib/i386-linux-gnu/libtinfo.so.5 \
   && rm -rf /var/lib/apt/lists/*
 
 ARG USER=tf2
