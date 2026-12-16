@@ -1,5 +1,11 @@
 # Changelog
 
+## [4.1.19](https://github.com/melkortf/tf2-servers/compare/4.1.18...4.1.19) (2026-12-16)
+
+### Bug Fixes
+
+* **tf2-base:** update tracked TF2 version to 11345174 ([0c3fdbd](https://github.com/melkortf/tf2-servers/commit/0c3fdbd39c3deb1b720ab9cafc2ffbcc018f743d))
+
 ## [4.1.18](https://github.com/melkortf/tf2-servers/compare/4.1.17...4.1.18) (2026-12-11)
 
 ### Bug Fixes
